@@ -1,0 +1,8 @@
+{
+  "name": "FoodWise – Food Waste Reduction & Expiry Management System",
+  "description": "Smart food inventory management, automated expiry tracking, waste analytics, AI recipe & usage suggestions, charity donation matching, and multilingual support.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

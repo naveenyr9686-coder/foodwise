@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FoodWise – Food Waste Reduction & Expiry Management System</title>
+    <meta name="description" content="Smart food inventory management, automated expiry tracking, waste analytics, AI recipe & usage suggestions, charity donation matching, and multilingual support." />
+    <meta property="og:title" content="FoodWise – Food Waste Reduction & Expiry Management System" />
+    <meta property="og:description" content="Smart food inventory management, automated expiry tracking, waste analytics, AI recipe & usage suggestions, charity donation matching, and multilingual support." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <script>
+      // Suppress Vite HMR WebSocket connection failure in proxy / iframe environment
+      (function() {
+        function isWsError(err) {
+          if (!err) return false;
+          var str = (err.message || err.stack || (typeof err === 'string' ? err : '')) || '';
+          return typeof str === 'string' && (
+            str.indexOf('WebSocket') !== -1 ||
+            str.indexOf('websocket') !== -1 ||
+            str.indexOf('failed to connect') !== -1
+          );
+        }
+        window.addEventListener('unhandledrejection', function(event) {
+          if (event && isWsError(event.reason)) {
+            event.preventDefault();
+            if (typeof event.stopImmediatePropagation === 'function') {
+              event.stopImmediatePropagation();
+            }
+          }
+        }, true);
+        window.addEventListener('error', function(event) {
+          if (event && (isWsError(event.error) || isWsError(event.message))) {
+            event.preventDefault();
+            if (typeof event.stopImmediatePropagation === 'function') {
+              event.stopImmediatePropagation();
+            }
+          }
+        }, true);
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+
