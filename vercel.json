@@ -1,0 +1,6 @@
+{
+  "rewrites": [
+    { "source": "/api/(.*)", "destination": "https://foodwise-okbv.onrender.com/api/$1" },
+    { "source": "/uploads/(.*)", "destination": "https://foodwise-okbv.onrender.com/uploads/$1" }
+  ]
+}
